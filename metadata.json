@@ -1,0 +1,6 @@
+{
+  "name": "Gatehouse Visitor & Access",
+  "description": "Enterprise campus visitor lifecycle, face verification, liveness screening, zone access control, anomaly detection, and AI security briefing console.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
